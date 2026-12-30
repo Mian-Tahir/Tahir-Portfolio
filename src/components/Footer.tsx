@@ -9,7 +9,7 @@ const Footer: React.FC = () => {
   const socialLinks = [
     { icon: <Github size={20} />, href: 'https://github.com/Mian-Tahir', label: 'GitHub' },
     { icon: <Linkedin size={20} />, href: 'https://www.linkedin.com/in/m-tahir-mahmood/', label: 'LinkedIn' },
-    { icon: <Twitter size={20} />, href: 'https://x.com/ta15159_tahir?t=IXP5Q-qg6622SnBJCPgGZw&s=09', label: 'Twitter' },
+    { icon: <Twitter size={20} />, href: 'https://x.com/ta15159_tahir', label: 'Twitter' },
     { icon: <Mail size={20} />, href: 'https://mail.google.com/mail/?view=cm&to=tahirmehmood1827@gmail.com', label: 'Email' },
   ];
 
@@ -148,7 +148,7 @@ const Footer: React.FC = () => {
               </li>
               <li className="flex items-center gap-2">
                 <MapPin size={24} className="text-primary" />
-                <span>Gojra, Punjab, Pakistan</span>
+                <span>Rawalpindi, Punjab, Pakistan</span>
               </li>
             </ul>
           </div>

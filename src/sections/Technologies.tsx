@@ -53,6 +53,9 @@ const CONCEPT_ICONS = {
   audio: svgIcon(
     "<path d='M2 12h.01'/><path d='M6 8v8'/><path d='M10 4v16'/><path d='M14 7v10'/><path d='M18 10v4'/><path d='M22 12h-.01'/>"
   ),
+  rest: svgIcon(
+    "<rect x='3' y='4' width='18' height='7' rx='2'/><rect x='3' y='13' width='18' height='7' rx='2'/><line x1='7' y1='7.5' x2='7.01' y2='7.5'/><line x1='7' y1='16.5' x2='7.01' y2='16.5'/>"
+  ),
 };
 
 interface Technology {
@@ -88,7 +91,7 @@ const rawCategories: RawCategory[] = [
       { name: 'JavaScript', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg', level: 'Advanced' },
       { name: 'TypeScript', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg', level: 'Proficient' },
       { name: 'Next.js', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg', level: 'Advanced' },
-      { name: 'Tailwind CSS', icon: 'https://www.svgrepo.com/show/333609/tailwind-css.svg', level: 'Advanced' },
+      { name: 'Tailwind CSS', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg', level: 'Advanced' },
       { name: 'Redux', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redux/redux-original.svg', level: 'Proficient' },
       { name: 'HTML5', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg', level: 'Advanced' },
       { name: 'CSS3', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg', level: 'Advanced' },
@@ -99,7 +102,7 @@ const rawCategories: RawCategory[] = [
     technologies: [
       { name: 'Node.js', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg', level: 'Advanced' },
       { name: 'Express.js', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg', level: 'Advanced' },
-      { name: 'REST APIs', icon: 'https://www.svgrepo.com/show/88703/api.svg', level: 'Advanced' },
+      { name: 'REST APIs', icon: CONCEPT_ICONS.rest, level: 'Advanced' },
       { name: 'JWT', icon: 'https://cdn.simpleicons.org/jsonwebtokens/D63AFF', level: 'Proficient' },
       { name: 'OAuth', icon: CONCEPT_ICONS.oauth, level: 'Proficient' },
       { name: 'RBAC', icon: CONCEPT_ICONS.rbac, level: 'Proficient' },
@@ -116,7 +119,7 @@ const rawCategories: RawCategory[] = [
   {
     name: 'Cloud & DevOps',
     technologies: [
-      { name: 'AWS S3', icon: 'https://www.svgrepo.com/show/448266/aws.svg', level: 'Proficient' },
+      { name: 'AWS S3', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original.svg', level: 'Proficient' },
       { name: 'Docker', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg', level: 'Working Knowledge' },
       { name: 'GitHub Actions', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/githubactions/githubactions-original.svg', level: 'Working Knowledge' },
       { name: 'CI/CD', icon: CONCEPT_ICONS.cicd, level: 'Working Knowledge' },
@@ -130,7 +133,7 @@ const rawCategories: RawCategory[] = [
       { name: 'Git', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg', level: 'Advanced' },
       { name: 'GitHub', icon: 'https://cdn.simpleicons.org/github/ffffff', level: 'Advanced' },
       { name: 'Postman', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg', level: 'Advanced' },
-      { name: 'Stripe', icon: 'https://www.svgrepo.com/show/331592/stripe-v2.svg', level: 'Proficient' },
+      { name: 'Stripe', icon: 'https://cdn.simpleicons.org/stripe/635BFF', level: 'Proficient' },
       { name: 'Axios', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/axios/axios-plain.svg', level: 'Advanced' },
     ],
   },

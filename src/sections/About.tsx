@@ -9,7 +9,7 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger';
 gsap.registerPlugin(ScrollTrigger);
 
 const About: React.FC = () => {
-  const [ref, inView] = useInView({
+  useInView({
     triggerOnce: true,
     threshold: 0.1,
   });

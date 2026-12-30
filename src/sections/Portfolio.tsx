@@ -23,7 +23,7 @@ const projects: Project[] = [
     id: 2,
     title: 'Annotation Tool (ANNA)',
     description: 'An AI-powered annotation platform enabling real-time object detection, segmentation, training, and collaboration with multi-model support.',
-    image: 'anna.png',
+    image: '/anna.png',
     category: ['full-stack', 'AI', 'frontend', 'backend'],
     technologies: [
       'React', 
@@ -44,7 +44,7 @@ const projects: Project[] = [
     id: 3,
     title: 'Chatley.AI',
     description: 'A 24/7 AI-powered voice assistant that handles business calls at scale, reducing operational costs by up to 40% with consistent, high-quality conversations.',
-    image: 'chatley.ai.png',
+    image: '/chatley.ai.png',
     category: ['full-stack', 'backend', 'frontend', 'AI'],
     technologies: [
       'React', 
@@ -61,8 +61,8 @@ const projects: Project[] = [
     id: 4,
     title: 'Jameel Akhtar Projects SPC',
     description: 'Trusted steel fabrication and welding specialists in Barka, providing custom trailer manufacturing, vehicle repair, furniture and electronics trading, transport services, and commercial solutions',
-    image: 'jameelaktharprojects.png',
-    category: ['frontend', 'backend'],
+    image: '/jameelaktharprojects.png',
+    category: ['full-stack', 'frontend', 'backend'],
     technologies: ['React', 'Tailwind CSS', 'Node.js', 'Express.js', 'MongoDB', 'JWT', 'google-map-react', 'EmailJS'],
     liveUrl: 'https://jameelakhtarprojects.com/',
   },
@@ -70,7 +70,7 @@ const projects: Project[] = [
     id: 5,
     title: 'Travel Website',
     description: 'A responsive multi-page travel website built with React and Tailwind CSS, featuring destination pages, service details, travel packages, guides, and a contact section for seamless user experience.',
-    image: 'travel website.PNG',
+    image: '/travel website.PNG',
     category: ['frontend'],
     technologies: ['React', 'JavaScript', 'Tailwind CSS', 'React Icons', 'Styled Components'],
     liveUrl: 'https://travel-website-delta-lovat.vercel.app/',
@@ -79,7 +79,7 @@ const projects: Project[] = [
     id: 6,
     title: 'Dash 180',
     description: 'Dash 180 is a fully responsive landing page for an AI-driven hotel analytics solution. Built with React and TypeScript, it features a clean, modern UI/UX powered by Tailwind CSS to deliver an intuitive and engaging experience.',
-    image: 'dash 180.PNG',
+    image: '/dash 180.PNG',
     category: ['frontend'],
     technologies: ['React', 'EmailJS', 'Tailwind CSS', 'TypeScript'],
     liveUrl: 'https://dash-180.vercel.app/',
@@ -88,7 +88,7 @@ const projects: Project[] = [
     id: 7,
     title: 'NOLMT.ai',
     description: 'NOLMT.ai is a full-stack generative AI SaaS for Text-to-Image, Image-to-Image, Text-to-Video, and Image-to-Video creation, powered by a granular credit system. It includes secure auth (email + Google), Stripe subscriptions/top-ups, S3 storage with signed downloads, a user dashboard, and an admin portal for analytics and plan/pricing management.',
-    image: 'nolmtai.png',
+    image: '/nolmtai.png',
     category: ['frontend', 'backend', 'AI', 'full-stack'],
     technologies: [
       'Wavespeed AI',
@@ -120,7 +120,7 @@ const projects: Project[] = [
     id: 8,
     title: 'Minibyte.Ai',
     description: 'MiniByte.AI is a high-performance, fully responsive landing page designed to work seamlessly across all screen sizes. It showcases a deep-tech engineering company specializing in Autonomous Systems, Enterprise AI Platforms, and Synthetic Environment Generation. Built with React, TypeScript, Tailwind CSS, GSAP, Framer Motion, and React-Scroll, the site delivers smooth scroll animations, dynamic text transitions, and an immersive storytelling experience. It highlights MiniByte’s technical domains—from multi-modal perception systems and distributed edge intelligence to simulation-driven synthetic data generation—while reflecting the company’s first-principles engineering philosophy, end-to-end system ownership, and technical partnerships with enterprise R&D teams, startups, industrial companies, and government agencies.',
-    image: 'minibyte.ai.png',
+    image: '/minibyte.ai.png',
     category: ['frontend'],
     technologies: ['React', 'framer', 'Tailwind CSS', 'TypeScript', 'gsap', 'react-scroll'],
     liveUrl: 'https://www.minibyte.ai/',
@@ -130,7 +130,7 @@ const projects: Project[] = [
     title: 'Accelerate',
     description:
       'Accelerate is an AI-powered coaching platform that gives users direct access to personalized coaching conversations with an AI version of coach Michael McIntyre. Users can explore resilience, goal-setting, and mindset through real-time text chat or live voice calls, getting immediate, thoughtful responses tailored to their questions. The platform makes professional coaching insights accessible anytime, helping users reflect on challenges, clarify objectives, and develop strategies for personal growth—all through an intuitive, conversation-driven interface that feels natural and supportive.',
-    image: 'accelerate.png',
+    image: '/accelerate.png',
     category: ['frontend', 'backend','full-stack','AI'],
     technologies: [
       'React',
@@ -139,9 +139,8 @@ const projects: Project[] = [
       'ElevenLabs',
       'lucide-react',
       'WebSocket-ready architecture',
-      'node.js',
-      'express.js',
-      'elevenlabs',
+      'Node.js',
+      'Express.js',
     ],
     liveUrl: 'https://accelerate-now.com/',
   },
@@ -150,7 +149,7 @@ const projects: Project[] = [
     title: 'AllThreads.ai',
     description:
       'AllThreads.ai is a multi-agent outreach platform that turns a single prompt into fully compliant, on-brand campaigns across email, LinkedIn, and phone. It helps sales teams orchestrate personalized multi-channel sequences in minutes instead of weeks, while giving revenue and ops leaders enterprise-grade governance, cost control, and full auditability. The product is designed for teams that want to scale AI-driven outreach without losing control over messaging, approvals, and compliance.',
-    image: '/allthreadsai.png', // update to your actual image filename
+    image: '/allthreadsai.png',
     category: ['frontend'],
     technologies: [
       'React',
@@ -160,14 +159,14 @@ const projects: Project[] = [
       'EmailJS',
       'context api'
     ],
-    liveUrl: 'https://allthreads.ai/',      // put your real URL here
+    liveUrl: 'https://allthreads.ai/',
   }
   
   
   
 ];
 
-type CategoryFilter = 'all' | 'full-stack' | 'frontend' | 'backend';
+type CategoryFilter = 'all' | 'full-stack' | 'frontend' | 'backend' | 'ai';
 
 const Portfolio: React.FC = () => {
   useInView({
@@ -186,6 +185,7 @@ const Portfolio: React.FC = () => {
 
   const filteredProjects = projects.filter((project: Project) => {
     if (filter === 'all') return true;
+    if (filter === 'ai') return project.category.includes('AI');
     return project.category.includes(filter);
   });
 
@@ -560,6 +560,17 @@ const Portfolio: React.FC = () => {
               }`}
             >
               Backend
+            </button>
+            <button
+              data-filter="ai"
+              onClick={() => handleFilterChange('ai')}
+              className={`px-6 py-3 rounded-full transition-all duration-300 opacity-0 ${
+                filter === 'ai'
+                  ? 'bg-primary text-white shadow-lg'
+                  : 'bg-background-lighter text-text-secondary hover:bg-background-light'
+              }`}
+            >
+              AI
             </button>
           </div>
 

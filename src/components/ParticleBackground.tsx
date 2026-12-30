@@ -1,5 +1,5 @@
 import React, { useCallback } from 'react';
-import type { Container, Engine } from 'tsparticles-engine';
+import type { Engine } from 'tsparticles-engine';
 import Particles from 'react-tsparticles';
 import { loadSlim } from 'tsparticles-slim';
 
@@ -12,7 +12,7 @@ const ParticleBackground: React.FC<ParticleBackgroundProps> = ({ className }) =>
     await loadSlim(engine);
   }, []);
 
-  const particlesLoaded = useCallback(async (container: Container | undefined) => {
+  const particlesLoaded = useCallback(async () => {
     // Optional: do something when particles are loaded
   }, []);
 

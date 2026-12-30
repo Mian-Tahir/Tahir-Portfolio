@@ -2,7 +2,7 @@ import React, { useEffect, useRef } from 'react';
 import { useInView } from 'react-intersection-observer';
 import AnimatedSection from '../components/AnimatedSection';
 import SectionTitle from '../components/SectionTitle';
-import { LayoutGrid, Server, Database, Globe, Code, RefreshCcw, Monitor } from 'lucide-react';
+import { LayoutGrid, Server, Globe, Code, RefreshCcw, Monitor, Bot, BrainCircuit } from 'lucide-react';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 
@@ -15,7 +15,7 @@ interface Service {
 }
 
 const Services: React.FC = () => {
-  const [ref, inView] = useInView({
+  useInView({
     triggerOnce: true,
     threshold: 0.1,
   });
@@ -34,6 +34,16 @@ const Services: React.FC = () => {
       icon: <Server size={36} className="text-primary" />,
       title: 'Backend Development',
       description: 'RESTful API development, server-side logic, authentication & authorization, and performance optimization.',
+    },
+    {
+      icon: <Bot size={36} className="text-primary" />,
+      title: 'AI Integration',
+      description: 'AI voice agents (Vapi.ai, Bolna.ai), OCR, and LLM-powered features embedded directly into your product — from prompt to production.',
+    },
+    {
+      icon: <BrainCircuit size={36} className="text-primary" />,
+      title: 'RAG & LLM Systems',
+      description: 'Retrieval-augmented knowledge systems, document intelligence, and context-aware assistants tuned to your data.',
     },
     {
       icon: <Monitor size={36} className="text-primary" />,
@@ -136,7 +146,7 @@ const Services: React.FC = () => {
       });
 
       // Add magnetic hover effects
-      cardRefs.current.forEach((card, index) => {
+      cardRefs.current.forEach((card) => {
         if (!card) return;
 
         const handleMouseEnter = (e: MouseEvent): void => {
